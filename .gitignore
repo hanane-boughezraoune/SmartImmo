@@ -1,0 +1,26 @@
+# Configuration privée
+config.php
+.env
+.env.*
+!.env.example
+
+# Bases de données et sauvegardes
+*.sqlite
+*.sqlite3
+*.db
+*.bak
+*.backup
+
+# Fichiers temporaires
+*.log
+*.tmp
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# Environnement de développement
+.vscode/
+.idea/
+node_modules/
+vendor/
