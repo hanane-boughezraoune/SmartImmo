@@ -18,6 +18,7 @@ function scrollToSection(sectionName) {
     if (navbar && navbar.classList.contains('active')) {
         navbar.classList.remove('active');
     }
+   
     
     if (sectionName === 'home') {
         window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -45,6 +46,22 @@ function scrollToSection(sectionName) {
     else if (sectionName === 'contact') {
         document.getElementById('contact-section').scrollIntoView({ behavior: 'smooth' });
     }
+}
+// Fonctions de navigation
+function scrollToHome() {
+    scrollToSection('home');
+}
+
+function scrollToVentes() {
+    scrollToSection('ventes');
+}
+
+function scrollToLocations() {
+    scrollToSection('locations');
+}
+
+function scrollToContact() {
+    scrollToSection('contact');
 }
 
 // Chargement des annonces
