@@ -1,8 +1,11 @@
-# Configuration privée
+# Configuration privée (contient les identifiants BDD)
 config.php
 .env
 .env.*
 !.env.example
+
+# Dossiers sensibles
+admin/
 
 # Bases de données et sauvegardes
 *.sqlite
