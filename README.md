@@ -61,7 +61,6 @@ Le fichier `config.php` (contenant les identifiants de la base de données) n'es
 
 ## 👤 Auteur
 
-**Votre Nom**
 - GitHub : [@hanane-boughezraoune](https://github.com/hanane-boughezraoune)
 
 
