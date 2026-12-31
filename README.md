@@ -63,7 +63,6 @@ Le fichier `config.php` (contenant les identifiants de la base de données) n'es
 
 **Votre Nom**
 - GitHub : [@hanane-boughezraoune](https://github.com/hanane-boughezraoune)
-- Email : boughezraoune.hanane@gmail.com
 
 
 ## 📄 Licence
